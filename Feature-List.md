@@ -1,1 +1,3 @@
-Welcome to the disc-store wiki!
+1. Browse discs
+2. View separate discs
+3. Checkout and purchase a disc
